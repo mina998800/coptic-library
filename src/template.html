@@ -204,7 +204,7 @@ function step(d,auto){if(!queue.length)return;
   if(n<0)n=queue.length-1;qi=n;load(queue[qi])}
 function onState(e){var S=YT.PlayerState;playing=e.data===S.PLAYING||e.data===S.BUFFERING;setPP();
   if(e.data===S.ENDED)step(1,true);
-  if(e.data===S.PLAYING){$('dur').textContent=fmt(player.getDuration());if(!tick)tick=setInterval(update,500)}}
+  if(e.data===S.PLAYING){var cit=byId(curId);if(cit)mediaSession(cit);setTimeout(msPos,800);$('dur').textContent=fmt(player.getDuration());if(!tick)tick=setInterval(update,500)}}
 var fails=0;
 function onErr(e){var c=e.data;fails++;toast(c===101||c===150?'صاحب الفيديو منع تشغيله هنا، هنكمل على اللي بعده.':'الفيديو مش متاح حاليًا، هنكمل على اللي بعده.');
   if(fails<5&&queue.length>1){setTimeout(function(){step(1,true)},1200)}else{fails=0;playing=false;setPP()}}
@@ -213,7 +213,7 @@ function update(){if(!ready||!player.getCurrentTime)return;var c=player.getCurre
   if(sleepAt&&Date.now()>=sleepAt){sleepAt=0;player.pauseVideo();$('slp').textContent='مؤقت النوم: لا';$('slp').classList.remove('on');toast('وقف التشغيل بمؤقت النوم.')}}
 var seeking=false;$('seek').oninput=function(){seeking=true;var d=player.getDuration()||0;$('cur').textContent=fmt(d*this.value/1000)};
 $('seek').onchange=function(){seeking=false;if(ready){player.seekTo((player.getDuration()||0)*this.value/1000,true)}};
-function setPP(){$('ppi').innerHTML=playing?'<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>':'<path d="M8 5v14l11-7z"/>';highlight()}
+function setPP(){msState();$('ppi').innerHTML=playing?'<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>':'<path d="M8 5v14l11-7z"/>';highlight()}
 function highlight(){var cs=document.querySelectorAll('.card');for(var i=0;i<cs.length;i++){var on=cs[i].dataset.id===curId;cs[i].classList.toggle('playing',on);var eq=cs[i].querySelector('.eq');if(eq)eq.style.animationPlayState=playing?'running':'paused';if(eq)eq.querySelectorAll('i').forEach(function(x){x.style.animationPlayState=playing?'running':'paused'})}}
 $('pp').onclick=function(){if(!ready)return;if(!curId){var items=filtered();if(items.length)startQueue(items,0);return}playing?player.pauseVideo():player.playVideo()};
 $('next').onclick=function(){step(1,false)};
@@ -222,9 +222,18 @@ $('shuf').onclick=function(){shuffle=!shuffle;this.classList.toggle('on',shuffle
 $('rep').onclick=function(){repeat=(repeat+1)%3;this.classList.toggle('on',repeat>0);$('repTag').textContent=repeat===2?'1':'';toast(['من غير تكرار.','تكرار القائمة كلها.','تكرار المقطع الحالي.'][repeat])};
 $('spd').onclick=function(){speedI=(speedI+1)%SPEEDS.length;this.textContent='السرعة '+SPEEDS[speedI]+'×';this.classList.toggle('on',speedI>0);if(ready)player.setPlaybackRate(SPEEDS[speedI])};
 var SL=[0,15,30,60];var sli=0;$('slp').onclick=function(){sli=(sli+1)%SL.length;sleepAt=SL[sli]?Date.now()+SL[sli]*60000:0;this.textContent='مؤقت النوم: '+(SL[sli]?SL[sli]+' دقيقة':'لا');this.classList.toggle('on',!!SL[sli])};
-function mediaSession(it){if(!('mediaSession' in navigator)||!it)return;try{navigator.mediaSession.metadata=new MediaMetadata({title:it.title,artist:it.channel,album:'مكتبة الصوتيات القبطية'});
-  navigator.mediaSession.setActionHandler('play',function(){player.playVideo()});navigator.mediaSession.setActionHandler('pause',function(){player.pauseVideo()});
-  navigator.mediaSession.setActionHandler('nexttrack',function(){step(1,false)});navigator.mediaSession.setActionHandler('previoustrack',function(){step(-1,false)})}catch(e){}}
+function mediaSession(it){var ms=navigator.mediaSession;if(!ms||!it)return;
+  try{var u='https://i.ytimg.com/vi/'+it.id+'/hqdefault.jpg';ms.metadata=new MediaMetadata({title:it.title,artist:it.channel,album:'مكتبة الصوتيات القبطية',artwork:[{src:u,sizes:'480x360',type:'image/jpeg'}]})}catch(e){}
+  function h(a,f){try{ms.setActionHandler(a,f)}catch(e){}}
+  h('play',function(){player.playVideo()});h('pause',function(){player.pauseVideo()});
+  h('previoustrack',function(){step(-1,false)});h('nexttrack',function(){step(1,false)});
+  h('seekbackward',function(d){player.seekTo(Math.max(0,player.getCurrentTime()-((d&&d.seekOffset)||10)),true);msPos()});
+  h('seekforward',function(d){player.seekTo(Math.min(player.getDuration()||1e9,player.getCurrentTime()+((d&&d.seekOffset)||10)),true);msPos()});
+  h('seekto',function(d){if(d&&typeof d.seekTime==='number'){player.seekTo(d.seekTime,true);msPos()}});
+  h('stop',function(){player.pauseVideo()});
+  msState()}
+function msState(){try{if(navigator.mediaSession)navigator.mediaSession.playbackState=playing?'playing':'paused'}catch(e){}}
+function msPos(){try{var d=player.getDuration()||0;if(navigator.mediaSession&&navigator.mediaSession.setPositionState&&d>0)navigator.mediaSession.setPositionState({duration:d,position:Math.min(player.getCurrentTime()||0,d),playbackRate:SPEEDS[speedI]})}catch(e){}}
 $('q').oninput=function(){query=this.value;renderList()};
 $('stats').innerHTML=[['hymns','ألحان وترانيم'],['sermons','عظات'],['liturgies','قداسات'],['saints','أفلام قديسين'],['bible','الكتاب المقدس']].map(function(s,i){return '<span class="stat" style="animation-delay:'+i*90+'ms"><b>'+count(s[0])+'</b> '+s[1]+'</span>'}).join('');
 $('foot').innerHTML='<div>تم عمل المكتبة بواسطة مينا عادل</div>';var fd=document.createElement('div');fd.textContent='كل المقاطع بتتشغّل من مشغّل يوتيوب الرسمي داخل الصفحة، ولا يتم تحميل أو حفظ أي ملف صوتي. المشغّل بيفضل ظاهر بحجم صغير لأن يوتيوب بيشترط كده. المفضلة محفوظة على جهازك فقط. أفلام القديسين فيديو كامل بيتسمع زي الصوت، والكتاب المقدس مسموع ومقروء على الشاشة.';$('foot').appendChild(fd);
