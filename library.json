@@ -1,861 +1,2554 @@
 [
- {
-  "id": "dT3brwyqbkw",
-  "title": "مصداقية الوحي فى العهد القديم   نهضة صوم الميلاد  ك العذراء جاردن سيتى انبا رافائيل  7 12 2019 المحا",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "lphGXYQiDZE",
-  "title": "اليوم السادس من نهضة صوم الميلاد المجيد الخميس الموافق 2023-12-7@san_mark_church_qena",
-  "channel": "كنيسة الكاروز مارمرقس الرسول بقنا",
-  "sections": [
-   "nativity"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "0Eg_UncIPjI",
-  "title": "الرسالة البابوية لعيد الميلاد المجيد 2026",
-  "channel": "Coptic Orthodox Church",
-  "sections": [
-   "nativity"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "rCGGSvLZ93c",
-  "title": "عظة \" شخصيات حول الميلاد \" لنيافة الانبا مكاريوس الاسقف العام",
-  "channel": "Anba Macarius",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "الأنبا مكاريوس"
- },
- {
-  "id": "OYqIgYsjUxY",
-  "title": "عظة \"اطفال بيبت لحم \" لنيافة الانبا مكاريوس الاسقف العام",
-  "channel": "Anba Macarius",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "الأنبا مكاريوس"
- },
- {
-  "id": "-4mvuYeGMbo",
-  "title": "عظة \"عجائب فى التجسد \" لنيافة الانبا مكاريوس الاسقف العام",
-  "channel": "Anba Macarius",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "الأنبا مكاريوس"
- },
- {
-  "id": "rvK1_WrVnS0",
-  "title": "عظة \"التجسد ودام بتولية العدراء \"  لنيافة الانبا مكاريوس الاسقف العام",
-  "channel": "Anba Macarius",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "الأنبا مكاريوس"
- },
- {
-  "id": "bZA887yFDZI",
-  "title": "ميلاد جديد - «ها العذراء تحبل وتلد ابنا وتدعو اسمه عمانوئيل» - نيافة الأنبا مقار - الحلقة 18",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "nativity"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "JIAYyLmg4Hw",
-  "title": "#ابونا #بيشوى #عياد #عظة #لعيد #الميلاد #المجيد",
-  "channel": "محبي القس بيشوي عياد القس بيشوي عياد",
-  "sections": [
-   "nativity"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "U-vVj1pq71E",
-  "title": "عظة الاحد.... 19/12/2021....الاحد الثاني من كيهك... القمص/أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- },
- {
-  "id": "SBDgbrKLF6Y",
-  "title": "رحله العائلة المقدسة...عظة ..الأحد 12/1/2020.... للقمص /أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- },
- {
-  "id": "taLcFSDjbnQ",
-  "title": "القداس الالهى الثاني يوم الاثنين من  صوم الميلاد المجيد 11 - 12 - 2023",
-  "channel": "St George Ava Abraam Heliopolis",
-  "sections": [
-   "nativity",
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "vMs-4f-fyKo",
-  "title": "Fr. Yostos El Antony & Fr. Pishoy Kamel Church Holy Liturgy, Nativity Fast Wed.12/13 القداس الإلهي",
-  "channel": "Virgin Mary and St.George Coptic Orthodox Church",
-  "sections": [
-   "nativity",
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "mFs_SFWYQdg",
-  "title": "Fr.Yostos El Antony & Fr. Pishoy Kamel Coptic Orthodox Church Holy Liturgy Sun 9/15/24 القداس الإلهي",
-  "channel": "Virgin Mary and St.George Coptic Orthodox Church",
-  "sections": [
-   "nativity",
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "5_fhNd_bfHw",
-  "title": "قداس عيد الميلاد المجيد ٢٠٢٥ من كاتدرائية ميلاد السيد المسيح بالعاصمة الادارية الجديدة",
-  "channel": "Logos TV",
-  "sections": [
-   "nativity",
-   "liturgies"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "u6_loLLSiL4",
-  "title": "nativity feast liturgy  القداس الالهي بكنيسه الانبا شنوده والانبا ابرام بكنتاكي",
-  "channel": "ST Shenouda & ST Abraam Coptic Orthodox Church KY",
-  "sections": [
-   "nativity",
-   "liturgies"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "4AMtn9k5xdQ",
-  "title": "عظة \" ختام الثيؤطوكيات\" لنيافة الانبا مكاريوس",
-  "channel": "Anba Macarius",
-  "sections": [
-   "nativity",
-   "sermons"
-  ],
-  "speaker": "الأنبا مكاريوس"
- },
- {
-  "id": "4BjNgXWEtoc",
-  "title": "ذكصولوجيات شهر كيهك للأنبا يؤانس من كنيسة العذراء مريم بالزيتون (تسبحة كيهك)",
-  "channel": "St. Mary Church - Zeitoun",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "AscLmQvDiDc",
-  "title": "مديح الله الازلى - التسبحة الكيهكية الانبا يوأنـــس",
-  "channel": "Tamav Ereny",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "MDskcbeNkow",
-  "title": "تي شيب إهموت إنتوتك | بصوت أنبا أنطونيوس | في التسبحة الكيهكية من مطرانية الأقباط الأرثوذكس بالقدس.",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "MR6slawKAxU",
-  "title": "ابصالية تي شيب اهموت انتوتك من سهرة كيهك الثانية || 2017",
-  "channel": "Elkedeseen Church كنيسة القديسين",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "uRbYZaJAtOM",
-  "title": "تى شيبهموت انطوتك ابصالية ادم على الهوس الثالث  تسبحة شهر كيهك",
-  "channel": "المرتل ماجد غطاس",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "MLV4OMiWtVI",
-  "title": "Kiahk Psali Adam for the third Hoos (Ti Shepehmout entotk)",
-  "channel": "Saint Mary Church Deacons Ministry",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "O96WZ8hWf_g",
-  "title": "Kiahk | The Fourth Hoos",
-  "channel": "Cantor Tharwat - Topic",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "b4GPTFqlG7E",
-  "title": "fourth hoos  kiahk praise by H.G Bishop Youssef, Bishop of Southern United States",
-  "channel": "Christian Youth Channel",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "JnTe95DdWZE",
-  "title": "افتح فاي بالتسبيح من تسبحة كيهك - أبونا داود لمعي",
-  "channel": "Fr Daoud Lamei",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "M09G8PiNidE",
-  "title": "مدائح كيهك - من مؤتمر اجذبني وراءك فنجري - أبونا داود لمعي",
-  "channel": "Fr Daoud Lamei",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "cxnVVTLim98",
-  "title": "تسبحة نصف الليل فى شهر كيهك - 79 - ختام الثيؤطوكيات الواطس",
-  "channel": "Christian Coptic Life حياة مسيحية قبطية",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "cYehljZk9ZU",
-  "title": "تسبحة نصف الليل ليوم الاربعاء باللغتين العربية والانجليزية",
-  "channel": "المرنمة فايزة ناثان Fayza Nassan",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "y1SGbEa1bys",
-  "title": "First Overnight Kiahk Midnight Praise  8 pm- Liturgy Ends 2 am",
-  "channel": "Saint Monica Coptic Orthodox Church",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "tdLwupXfGaQ",
-  "title": "1st Sunday of Kiahk Vespers, Tasbeha and Praises | St. Mark Coptic Orthodox Church Live Stream",
-  "channel": "St. Mark Coptic Orthodox Church",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "9bbQ9Cmy4g8",
-  "title": "Kiahk Vesper Praise",
-  "channel": "SUS Coptic Diocese - Topic",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "hsVSSS0AlhI",
-  "title": "Saturday Vespers And Kiahk Praises 12/24/2022",
-  "channel": "Virgin Mary and St. John's Church Bayonne, NJ",
-  "sections": [
-   "kiahk"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "aVFgnHHOWHc",
-  "title": "The Coptic Orthodox Divine Liturgy in English Complete",
-  "channel": "mauricecyril",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "YW24AqrNX88",
-  "title": "Liturgy of St Basil (Coptic/Arabic) (feat. Fr. Philopateer Kamal)",
-  "channel": "Coptic Oud - Topic",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "qDXudLq7xvg",
-  "title": "قداس غريغوري ابونا يوسف اسعد",
-  "channel": "Christian Radio Channel",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "EK4KZtyle9w",
-  "title": "القداس الباسيلى التعليمى - عربى - ابونا ابرأم الابنوبى - تقديس الدم",
-  "channel": "Alleluia",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "drZ0JxulQgk",
-  "title": "القداس الباسيلى التعليمى - عربى - ابونا ابرأم الابنوبى",
-  "channel": "Alleluia",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "2SQNABKlkBk",
-  "title": "Coptic Orthodox Divine Liturgy [Anaphora] (Part 1)",
-  "channel": "DivineAegis02",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "gBixTJ-KN_Q",
-  "title": "St. Basil's Liturgy - The Commemoration of the Saints (Coptic) مجمع القداس الباسيلي قبطي",
-  "channel": "ilovetasbeha",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "7BNcLRv4MVM",
-  "title": "القداس الإلهي - الصوم الكبير - 25 فبراير 2025",
-  "channel": "St. Mark & Ava Bishoy Coptic Orthodox Church",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "cbvDPOs8ttI",
-  "title": "Sunday Arabic Liturgy  - H.G. Bishop anba macarius &Fr. David Bebawy  09/03/2017",
-  "channel": "Saint George and Saint Shenouda Coptic Orthodox Church of Jersey City NJ",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "iuh_ySHD2_E",
-  "title": "Holy Liturgy (Arabic) - H.G. Bishop Raphael",
-  "channel": "St. Mark Coptic Orthodox Church",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "pZhj88fZbO4",
-  "title": "Divine Liturgy with H.G. Bishop Boulos | St. Mary Ottawa",
-  "channel": "Coptic Orthodox Diocese of Eastern Canada",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "D4xG4WrF7Ws",
-  "title": "القداس الالهى الاول يوم الاحد ( أحد الساميرية ) من الصوم الكبير  23 / 3 / 2025",
-  "channel": "St George Ava Abraam Heliopolis",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "3y4qb65_C_s",
-  "title": "The Lakan Prayers & The Holy Theophany Feast Liturgy  1/20/2020",
-  "channel": "Saint George and Saint Shenouda Coptic Orthodox Church of Jersey City NJ",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "6XoiF9dcTWA",
-  "title": "Live USA: The Divine Liturgy from Saint Mark Coptic Orthodox Church, DC",
-  "channel": "Christian Youth Channel",
-  "sections": [
-   "liturgies"
-  ],
-  "speaker": "متحدثون آخرون"
- },
- {
-  "id": "1cQZX00FAqU",
-  "title": "18ـ لكل شئ تحت السموات وقت 31 05 1989 محاضرات يوم الأربعاء البابا شنودة الثالث",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "1qUhhgiSRW0",
-  "title": "لا تدخل الملكوت وحدك - لقداسة البابا شنوده الثالث - 11 ديسمبر 2002",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "-CQLdLiANhw",
-  "title": "\"الآباء الرسل\" - لقداسة البابا شنوده الثالث - 22 يونيه 2005",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "2GnBVsW0KRM",
-  "title": "الافتقاد - عظة قداس عيد جلوس قداسة البابا شنودة الثالث 13 نوفمبر 1988 وسيامة اباء اساقفة",
-  "channel": "Alleluia",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "HcxJ4EAed08",
-  "title": "39ـ العوائق وليست موانع 09 12 1992 محاضرات يوم الأربعاء البابا شنودة الثالث",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "IPP_Zv3BS3s",
-  "title": "31ـ الخوف والسلام القلبى 14 10 1992 محاضرات يوم الأربعاء البابا شنودة الثالث",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "q3exkYAimrI",
-  "title": "8ـ الأتضاع 01 05 1991 محاضرات يوم الأربعاء البابا شنودة الثالث",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "cbgN503PO-k",
-  "title": "6ـ القسوة 12 02 1992 محاضرات يوم الأربعاء البابا شنودة الثالث",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "w8yRnFhU4X4",
-  "title": "22ـ أحياناً تكون السرعة حكمة 20 06 1990  محاضرات يوم الأربعاء البابا شنودة الثالث",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "KxFm1vuRBqU",
-  "title": "استقبال العام الجديد † عظه للبابا شنودة الثالث † 1975",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "UtjgUOmuvM0",
-  "title": "مثل الغنى ولعازر † وعظه للبابا شنودة الثالث † من أمثال السيد المسيح † 1999",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "c6LPTwsEwbI",
-  "title": "قيامة السيد المسيح من بين الأموات † عظه هامه جدا للبابا شنوده الثالث † 1996",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "zB1Wpo5eLI4",
-  "title": "الصلاة والحديث مع الله † عظه للبابا شنوده الثالث † 1989",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "gB7gaGxVKA4",
-  "title": "حلاوة الخطيه وقساوة القلب † وعظه رائعه للبابا شنوده الثالث † 1977",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "tNx6_xKomWQ",
-  "title": "هل قال السيد المسيح انا الله اعبدونى ؟ † سؤال هام جداً للبابا شنوده الثالث † 1989",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "JDY5AJuYGy4",
-  "title": "الخطايا الأمهات عظه للبابا شنوده الثالث 29/05/1991",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "kNPOadn4QoM",
-  "title": "آداب الحديث والمناقشة † عظه للبابا شنوده الثالث † 1988",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "nJJJxxACzME",
-  "title": "عظة - لا تخافوا - قداسة البابا شنودة الثالث",
-  "channel": "Coptic Faith",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "gbs6lIcloLk",
-  "title": "عظة - الفتور الروحي و اسبابه - البابا شنودة الثالث",
-  "channel": "Coptic Faith",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "-GM5vqvoo-s",
-  "title": "إتخانق مع ربنا - وعود الله قداسة البابا شنودة الثالث",
-  "channel": "Hanan Gobran",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "u0wAmC4u_kA",
-  "title": "أحد الابن الضال من الصوم الكبير | البابا شنودة الثالث | العظة الكاملة",
-  "channel": "Gems of the Word | جواهر الكلمة",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "iimOQfhp8I4",
-  "title": "كيف نستفيد من الصوم الكبير | البابا شنودة الثالث  | 9 مارس 2005 | جودة عالية",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا شنودة الثالث"
- },
- {
-  "id": "jfNAFR-OI0g",
-  "title": "العظة الاسبوعية لقداسة البابا الأنبا تواضروس الثانى من كنيسة السيدة العذراء  والقديس يوسف بسموحة",
-  "channel": "Logos TV",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "5m8_rF7tne4",
-  "title": "التطويبات | عظة البابا تواضروس في قداس تدشين كاتدرائية البشارة والملاك غبريال بمحور ترعة المحمودية",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "RdK17IXCZ_Q",
-  "title": "رسالة كورنثوس الثانية - الإصحاح 12 - مع البابا تواضروس الثاني - «فرح عظيم» - يوميات قراءة وتأمل",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "c_8RTJioUng",
-  "title": "رسالة كورنثوس الثانية - الإصحاح السادس - مع البابا تواضروس الثاني - «فرح عظيم» - يوميات قراءة وتأمل",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "TajFjJ8ulzM",
-  "title": "«فرح عظيم»- الإصحاح 8 من رسالة بولس الرسول إلى أهل رومية.. يوميات قراءة وتأمل- البابا تواضروس الثاني",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "rI4h7rB3ikw",
-  "title": "«فرح عظيم»- الإصحاح 12من رسالة بولس الرسول إلى أهل رومية.. يوميات قراءة وتأمل- البابا تواضروس الثاني",
-  "channel": "Mesat - مي سات",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "البابا تواضروس الثاني"
- },
- {
-  "id": "1AbD6Ww97aw",
-  "title": "14- هل يفقد الله أحد أولاده - سلسلة مؤتمرات \"هلم نتحاجج\" 2026 - أبونا داود لمعى",
-  "channel": "Fr Daoud Lamei",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "eGC2S1lNCqw",
-  "title": "عظة - لا أصعد فى وسطك .. خدمة الله بدون الله - أبونا داود لمعي",
-  "channel": "Fr Daoud Lamei",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "tu2Ey-nYIZA",
-  "title": "عشاء عرس الحمل - مؤتمر مين هيدخل السما - أبونا داود لمعي",
-  "channel": "Fr Daoud Lamei",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "XErUJikyZAY",
-  "title": "ليه ؟ †  وعظه قويه لأبونا داود لمعي † Why † abouna Dawood Lamey",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "epucB4FDh0E",
-  "title": "ليه الله سايب الشر فى العالم ؟ † عظة ابونا داود لمعي † سلسله عظات عن الشك والالحاد",
-  "channel": "Coptic Mix",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "VJzgdnqxQTY",
-  "title": "شهوة الفرح - مؤتمر الشهوات الروحية - أبونا داود لمعي",
-  "channel": "Fr Daoud Lamei",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "أبونا داود لمعي"
- },
- {
-  "id": "MtHPb1FW40I",
-  "title": "ان كان احد لايولد ثانية من فوق لايقدر ان يرا ملكوت الله عظة قداس السبت 24 10 2020 انبا رافائيل",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "31eujado2C4",
-  "title": "الحياة الابدية  عظة قداس عيد الصليب 27 9 2020 انبا رافائيل",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "KwqIFCiqfbw",
-  "title": "الانسان كائن سمائي 25   9 2020انبا رافائيل -عظة قداس عيد الشهيد استفانوس",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "Yg1YJBtOrnQ",
-  "title": "ليس تلميذ افضل من معلمة -انبا رافائيل- عظة عشية عيد استفانوس 24 9 2020",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "TJwErIx-R0c",
-  "title": "عظة قداس الاثنين من الاسبوع السابع من الخماسين المقدسة وعيد دخول المسيح ارض مصر  انبا رافائيل 1 6 20",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "jO_qE-AroSM",
-  "title": "مثل العبد الذي لا يغفر #أنبا_رافائيل  عظة بصخة الساعة الحادية عشرة من ليلة الأربعاء  30-4-2024",
-  "channel": "Bishop Ava Raphail",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "87Gy3X4bh08",
-  "title": "فكر وتعاليم ربنا يسوع المسيح بخصوص الصيام في كل الكتاب المقدس - الأنبا رافائيل الأسقف العام",
-  "channel": "قناة الكنوز القبطية الأولى",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا رافائيل"
- },
- {
-  "id": "7-K_qsHtNTg",
-  "title": "عظة \" كيف نعيد عيدا روحانيا \" لنيافة الانبا مكاريوس الاسقف العام",
-  "channel": "Anba Macarius",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "الأنبا مكاريوس"
- },
- {
-  "id": "7J25G0BON3E",
-  "title": "عظة الأحد....12/12/2021.... بالتسبيح نعلن ايماننا.... القمص/أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- },
- {
-  "id": "6E5SCKUAeyw",
-  "title": "البداية الجديدة...عظة ..الأحد 29/12/2019 .... للقمص /أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- },
- {
-  "id": "YughpgInUoc",
-  "title": "عظة 6/12/2020...الترك لاجل المسيح....... القمص/أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- },
- {
-  "id": "P2q_3mr6F-Y",
-  "title": "عظة.... 27/11/2020..نقل جبل المقطم....... القمص/أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- },
- {
-  "id": "fm8ks8RxuCA",
-  "title": "عظة الاحد....نحن صنعة يديه15/11/2020     القمص/أنجيلوس جرجس",
-  "channel": "القمص انجيلوس جرجس Fr.angelos gerges",
-  "sections": [
-   "sermons"
-  ],
-  "speaker": "القمص أنجيلوس جرجس"
- }
+{
+"id": "O3Swp5dtKJE",
+"title": "الكتاب المقدس  سفر التكوين كاملا مسموع ومقروء بالتشكيل بدون موسيقى (جودة عالية)",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: الشريعة والتاريخ"
+]
+},
+{
+"id": "mVwUC0T-uA0",
+"title": "استمع وشاهد سفر الخروج كامل مسموع ومقروء بجودة عالبة بدون موسيقى",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: الشريعة والتاريخ"
+]
+},
+{
+"id": "Out3vDAwKbc",
+"title": "الكتاب المقدس | سفر اللاويين مسموع ومقروء بالتشكيل بدون موسيقى ( جودة عالية )",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: الشريعة والتاريخ"
+]
+},
+{
+"id": "KPEJlUbdNHU",
+"title": "استمع وشاهد سفر العدد كامل مسموع ومقروء بجودة عالبة بدون موسيقى",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: الشريعة والتاريخ"
+]
+},
+{
+"id": "Oq1ZkNup8BI",
+"title": "الكتاب المقدس | سفر التثنية كاملا مسموع ومقروء بجودة عالية بدون موسيقى",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: الشريعة والتاريخ"
+]
+},
+{
+"id": "2qoW6fR0Lzs",
+"title": "الكتاب المقدس  سفر يشوع كاملا مسموع ومقروء بالتشكيل وبالموسيقى جودة عالية",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: الشريعة والتاريخ"
+]
+},
+{
+"id": "t0RWYUxbcOY",
+"title": "استمع وشاهد سفر المزامير كامل مسموع ومقروء باللغة العربية بالتشكيل بدون موسيقى",
+"channel": "الكتاب المقدس مسموع ومقروء",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "i9ROAKE8jik",
+"title": "[1] ترتيل سفر المزامير بالكامل | الجزء الأول من مزمور 1 إلى 50 | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "yScAoAW5rgY",
+"title": "[2] ترتيل سفر المزامير بالكامل | الجزء الثانى من مزمور 51 إلى 100 | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "dbwKIfINNaA",
+"title": "[3] ترتيل سفر المزامير بالكامل | الجزء الثالث من مزمور 101 إلى 151| برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "4I2tjW-Ci18",
+"title": "ترتيل سفر الأمثال بالكامل | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "F7xtq_eV79g",
+"title": "ترتيل سفر الجامعة بالكامل | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "lfOijjDmBEQ",
+"title": "ترتيل سفر نشيد الأناشيد بالكامل | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: المزامير والأسفار الشعرية"
+]
+},
+{
+"id": "pHe5-85L5BQ",
+"title": "سفر الحكمة بالكامل | الأسفار القانونية الثانية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: الأسفار القانونية الثانية"
+]
+},
+{
+"id": "i0FeITU1YUA",
+"title": "سفر طوبيا بالكامل مسموع | من الأسفار القانونية الثانية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: الأسفار القانونية الثانية"
+]
+},
+{
+"id": "WFewsexTr2s",
+"title": "سفر يهوديت بالكامل مسموع | من الأسفار القانونية الثانية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: الأسفار القانونية الثانية"
+]
+},
+{
+"id": "1QRHvP1KgKQ",
+"title": "تتمة سفر أستير بالكامل | الأسفار القانونية الثانية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد القديم: الأسفار القانونية الثانية"
+]
+},
+{
+"id": "palayzCPlvg",
+"title": "انجيل متى كامل مسموع ومقروء باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الأناجيل وأعمال الرسل"
+]
+},
+{
+"id": "7e-O6wJ4T4g",
+"title": "انجيل مرقس كامل مسموع ومقروء باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الأناجيل وأعمال الرسل"
+]
+},
+{
+"id": "o5OoI57Pb-8",
+"title": "إنجيل لوقا مسموع ومقروء باللغة العربية كاملا بدون موسيقى",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الأناجيل وأعمال الرسل"
+]
+},
+{
+"id": "suBb2F0W6kA",
+"title": "انجيل يوحنا كامل مسموع ومقروء باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الأناجيل وأعمال الرسل"
+]
+},
+{
+"id": "cDp8940is6A",
+"title": "سفر اعمال الرسل مسموع ومقروء باللغة العربية كاملاً",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الأناجيل وأعمال الرسل"
+]
+},
+{
+"id": "EY_CLvsn2pY",
+"title": "رسالة بولس الرسول الى أهل رومية كاملة مسموعة ومقروءة باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "mOg_t9wF8eQ",
+"title": "رسالة بولس الرسول الأولى إلى أهل كورنثوس كاملة مسموعة ومقرؤة باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "j7fGcRBGbNc",
+"title": "رسالة بولس الرسول الثانية إلى أهل كورنثوس كاملة مسموعة ومقرؤة باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "rHZ7yrM2GUU",
+"title": "رسالة بولس الرسول إلى أهل غلاطية مسموع ومقروء باللغة العربية كاملة بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "omaRtW9i8hw",
+"title": "رسالة بولس الرسول إلى أهل أفسس كاملة _ مسموع ومقروء باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "xxqVib5vC5g",
+"title": "رسالة بولس الرسول إلى أهل فيلبى كاملة مسموعة ومقروءة باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "i1ExqER2NZ0",
+"title": "رسالة بولس الرسول إلى أهل كولوسى كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "2lBKZlrtsHo",
+"title": "رسالة بولس الرسول الاولى إلى أهل تسالونيكى كاملة _ مسموع ومقروء باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "wBQa6tbhaS4",
+"title": "رسالة بولس الرسول الثانية إلى أهل تسالونيكى كاملة _ مسموع ومقروء باللغة العربية",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "35PLQHwkEMs",
+"title": "رسالة بولس الرسول الاولى إلى تيموثاوس كاملة _ مسموع ومقروء باللغة العربية بالتشكيل بدون موسيقى",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "6npPNIhcBto",
+"title": "رسالة بولس الرسول الثانية إلى تيموثاوس كاملة _ مسموع ومقروء باللغة العربية بالتشكيل بدون موسيقى",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "lP144X2wqZA",
+"title": "رسالة بولس الرسول إلى تيطس كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "W9lb62f5LQo",
+"title": "رسالة بولس الرسول إلى فليمون كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "npjMFw7mp70",
+"title": "رسالة بولس الرسول إلى العبرانيين كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "OIKGyTArcvw",
+"title": "جميع رسائل معلمنا بولس الرسول بالترتيب مسموعه ومقروءة باللغة العربية بالتشكيل فى سبع ساعات كاملة",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: رسائل بولس الرسول"
+]
+},
+{
+"id": "cFFbdhUmjPg",
+"title": "رسالة يعقوب الرسول  كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "23pnzcGbX_c",
+"title": "رسالة بطرس الرسول الأولى كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "3lkmCAl6a5o",
+"title": "رسالة بطرس الرسول الثانية كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "L7t08bZoj9w",
+"title": "رسالة يوحنا الرسول الأولى كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "c20n70lNGiw",
+"title": "رسالة يوحنا الرسول الثانية كاملة _ مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "r35R0-Og3dc",
+"title": "رسالة يوحنا الرسول الثالثة | الكتاب المقدس المسموع | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "qa0gfK7UZRA",
+"title": "رسالة يهوذا الرسول كاملة مسموعة ومقروءة باللغة العربية بالتشكيل بدون موسيقى",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "iFfHlM0qtYI",
+"title": "سفر الرؤيا كامل مسموع ومقروء باللغة العربية بالتشكيل",
+"channel": "الكتاب المقدس المسموع والمقروء باللغة العربية",
+"tags": [
+"bible|العهد الجديد: الرسائل الجامعة والرؤيا"
+]
+},
+{
+"id": "il1GRxMJA1c",
+"title": "تسبحة كيهك - الأنبا يوأنس | الهوس الأول",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "cGLydvJ4rjY",
+"title": "تسبحة كيهك - الأنبا يوأنس | الهوس الثاني",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "06OdRtzrG5E",
+"title": "تسبحة كيهك - الأنبا يوأنس | الهوس الثالث",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "vfHcmDSd0lA",
+"title": "تسبحة كيهك - الأنبا يوأنس | الهوس الرابع",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "qdZP7SPF9yk",
+"title": "تسبحة كيهك - الأنبا يوأنس | مديحة الله الأزلى",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "Lz42W57P4Uw",
+"title": "تسبحة كيهك - الأنبا يوأنس | مجمع القديسين",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "JEnOARKkmEY",
+"title": "تسبحة كيهك - الأنبا يوأنس | مديحة أجيوس أوثيئوس",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "1Nwdugq6QPM",
+"title": "تسبحة كيهك - الأنبا يوأنس | لحن شيري ني ماريا",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "IUU4mvQ9gIU",
+"title": "تسبحة كيهك - الأنبا يوأنس | شاشف إنسوب إميني - سبع مرات كل يوم",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "4BjNgXWEtoc",
+"title": "ذكصولوجيات شهر كيهك للأنبا يؤانس من كنيسة العذراء مريم بالزيتون (تسبحة كيهك)",
+"channel": "St. Mary Church - Zeitoun",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "AscLmQvDiDc",
+"title": "مديح الله الازلى - التسبحة الكيهكية الانبا يوأنـــس",
+"channel": "Tamav Ereny",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "5ArrRaONhLk",
+"title": "التسبحة الكيهكية ( سنرجيا 1 ) البابا تواضروس والاباء الاساقفة وخورس الاكليريكية بقيادة المعلم ابراهي",
+"channel": "Alleluia",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "LrcIBgpb-jI",
+"title": "التسبحة الكيهكية ( سنرجيا 4 ) البابا تواضروس والاباء الاساقفة وخورس الاكليريكية بقيادة المعلم ابراهي",
+"channel": "Alleluia",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "Ilv_G08CU1A",
+"title": "التسبحة الكيهكية من الكنيسة المرقسية بالأزبكية ويرأس الصلاة نيافة الأنبا رافائيل",
+"channel": "Alleluia",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "HhKQSDEOJxc",
+"title": "تسبحة شهر كيهك الانبا رافائيل",
+"channel": "Alleluia",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "8-xIE9qti_8",
+"title": "الحان شهر كيهك - ترتيب تسبحة نصف الليل احاد شهر كيهك - ابونا ابرأم الابنوبى",
+"channel": "Alleluia",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "iPzGSi-6yx0",
+"title": "ألبوم لغة السماء 1 | تسبحة نصف الليل باللغة العربية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "Z8P50XPl8uM",
+"title": "ألبوم لغة السماء 2 | تسبحة نصف الليل باللغة القبطية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "9Z-SCPn2K2o",
+"title": "ألبوم لغة السماء 3 | تسبحة نصف الليل ليوم الأحد| برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "MDskcbeNkow",
+"title": "تي شيب إهموت إنتوتك | بصوت أنبا أنطونيوس | في التسبحة الكيهكية من مطرانية الأقباط الأرثوذكس بالقدس.",
+"channel": "Mesat - مي سات",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "JnTe95DdWZE",
+"title": "افتح فاي بالتسبيح من تسبحة كيهك - أبونا داود لمعي",
+"channel": "Fr Daoud Lamei",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "M09G8PiNidE",
+"title": "مدائح كيهك - من مؤتمر اجذبني وراءك فنجري - أبونا داود لمعي",
+"channel": "Fr Daoud Lamei",
+"tags": [
+"hymns|تسبحة كيهك"
+]
+},
+{
+"id": "0o8xUkLWerE",
+"title": "الحان عيد الميلاد المجيد 2021 خوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "3hFlhw1Hnig",
+"title": "الحان عيد الميلاد المجيد 2019 خوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "kiYSMK6obPE",
+"title": "الحان قداس عيد الميلاد المجيد 2025",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "2GdL9QdToqY",
+"title": "الحان قداس عيد الميلاد المجيد 2026",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "qZmeIoKRluo",
+"title": "الحان الميلاد ( ايبارثينوس - بيجين ميسي - المحير - اجيوس ) 2025 خورس الاكليريكية بقيادة المعلم ابراه",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "dEC-OjzC4g4",
+"title": "الحان عيد الميلاد المجيد 2023 - خوروس الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "aQv80yf4JG0",
+"title": "مزمور التوزيع الفرايحى الكبير قداس عيد الميلاد المجيد 2019 لخوروس الكلية الاكليريكية بقيادة المعلم",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "fJKuQ1DoEFM",
+"title": "المزمور السنجارى لعيد الميلاد المجيد 2019 لخوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "yVoW6kouhsc",
+"title": "مرد انجيل عيد الميلاد المجيد 2020 لخوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "8SHKjvheYxY",
+"title": "الحان عيد الغطاس المجيد للمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "ttyo9-4O6_U",
+"title": "الحان عيد الغطاس - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "Go101IW_MJ4",
+"title": "مزمور التوزيع الفرايحى الكبير - قداس عيد الغطاس المجيد 2007 - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "QyRr7v5PB90",
+"title": "لحن اوران انشوشو عيد الغطاس ويوحنا المعمدان للمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "uq12BwIftfY",
+"title": "\"أنشودة السماء\" .. عيد الغطاس .. ذكصولوجية عيد الغطاس - قناة مار مرقس",
+"channel": "Tv Coptic",
+"tags": [
+"hymns|الميلاد والغطاس"
+]
+},
+{
+"id": "DcR5CZdSEhk",
+"title": "الحان الصوم الكبير المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "tbKk9jEFLdk",
+"title": "الحان الصوم المقدس - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "3n9hNXx5nXU",
+"title": "لحن ميغالو لخورس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "am0pfDInS8g",
+"title": "مزمور التوزيع - سبوت واحاد الصوم المقدس - المعلم ابراهيم عياد - خورس شمامسة باريس",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "7cTq71y79mg",
+"title": "لحن تى شورى والهيتينيات جمعة ختام الصوم المقدس للمعلم ابراهيم عياد وخوروس الاكليريكية",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "Y3GgD8ODeeQ",
+"title": "ألبوم فوق الجبال | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "RFQD_ZR9cCI",
+"title": "ذكصولوجيات الصوم الكبير | ألبوم فوق الجبال | تسبحة الصوم الكبير",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "umvC0Nlw5_w",
+"title": "إبصالية آدام على الهوس الأول | من صلوات الصوم الكبير | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "uKlHjpfeO9s",
+"title": "أنا اعرف انك صالح  | من تسبحة الصوم الكبير | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "dzt2r6wDavE",
+"title": "لحن أونيشتى | من تسبحة الصوم الكبير | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "lc8RooXMkhI",
+"title": "الحان اسبوع الالام - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "lilH0JMhsFA",
+"title": "افنوتى ناى نان وابؤرو الحزاينى - ختام البصخة - خورس الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "LGNC1tDoBWk",
+"title": "الحان اسبوع الالام - ابونا ابرام الابنوبى - افنوتى ناى نان وابؤرو وختام البصخة",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "lw7e1Vn7zzA",
+"title": "لحن اكسماروؤوت لاسبوع الالام",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "jXNdc_gzEJk",
+"title": "ترتيل أناجيل أحداث يوم خميس العهد من البصخة المقدسة مع باقة ترانيم معزية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "XjCaFKLgCPs",
+"title": "ترتيل أناجيل أحداث يوم الجمعة العظيمة من البصخة المقدسة مع باقة ترانيم معزية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "cE8lyCcy4qk",
+"title": "أناجيل الباراقليط مُرتَلة من الساعة الأولي من ليلة الجمعة العظيمة مع ترانيم معزية | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "R67AFNJXJx4",
+"title": "مراثي ارميا | من نبؤات الساعة الثانية عشر ليوم الجمعة العظيمة | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|الصوم الكبير والبصخة"
+]
+},
+{
+"id": "HA3UieX9Lw0",
+"title": "الحان دورة قداس عيد القيامة المجيد 2024 - خورس الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "j_1v4pttFxo",
+"title": "الحان عيد القيامة المجيد - خورس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "I_DeP_Y7HUE",
+"title": "الحان عيد القيامة المجيد - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "sdN1LGTa11I",
+"title": "طاى شورى والهيتنيات ( قداس عيد القيامة 2024 ) خورس الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "ceMOiKh97NY",
+"title": "مزمور التوزيع الفرايحى الكبير لعيد القيامة المجيد لخوروس الكلية الاكليريكية بقيادة المعلم ابراهيم",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "kkMfBKo7hwA",
+"title": "الحان قداس عيد القيامة المجيد 2025",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "iSYIY1GGchw",
+"title": "الحان دورة عيد القيامة و الخمسين المقدسة ابونا رويس فريد والمعلم سامح كمال والمعلم صموئيل عادل",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "C1ra1IuIfBU",
+"title": "انجيل الخماسين المقدسة - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "L47ySye5lWY",
+"title": "انجيل قداس الخماسين المقدسة - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|القيامة والخماسين"
+]
+},
+{
+"id": "EntGmgtJv8E",
+"title": "الحان عيد الصليب - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "5fcTMa7OswU",
+"title": "تى شورى وفاى ايطاف اينف وهيتنيات عيد الصليب خوروس الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "jHFPOrMtOqQ",
+"title": "مزمور التوزيع لعيد الصليب لخوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "XjwpGhEigLk",
+"title": "لحن ايطاف اين نى اسخاى لعيد الصليب خوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "NDBthaxfJ_E",
+"title": "الحان عيدى الصليب المعلم ابراهيم عياد وخورس الكلية الاكليريكية",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "EQFxfxmiqls",
+"title": "الحان عيد النيروز - المعلم ابراهيم عياد - خورس الكلية الاكليريكية",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "jGqnGDFcqzE",
+"title": "مزمور التوزيع الكبير - عيد النيروز - للمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|الصليب والنيروز"
+]
+},
+{
+"id": "HaEb37CbP1I",
+"title": "تمجيد السيدة العذراء للمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "z527G8ZfOP8",
+"title": "تمجيد السيدة العذراء مريم | المعلم ابراهيم عياد وابونا انطونيوس ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "k4wwmnNhf84",
+"title": "مديح السيدة العذراء ابونا رويس فريد",
+"channel": "Alleluia",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "v1EHG2xEEFo",
+"title": "ترانيم ومدائح السيدة العذراء مريم - ابونا رويس فريد والمرتل ابانوب صبحى",
+"channel": "Alleluia",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "dQWUsI0xYC4",
+"title": "يا سلام عالعدراء - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "ZA_3fK9xHBk",
+"title": "امنا يا عدرا يا ام المسيح - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "jD9zyyhrlbM",
+"title": "سيمفونية مريمية 1 الجزء الأول | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "JC6P6BhubJE",
+"title": "سيمفونية مريمية 1 الجزء الثانى| برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "sQ_wfJ3tbT8",
+"title": "يا أمي حنانك | سيمفونية مريمية 2 | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "h5nefeUJXQo",
+"title": "مباركة أنتِ فى النساء - من ثيئوطوكية الجمعة - برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "sg6wurm0ti8",
+"title": "أيتها الغير الدنسة العفيفة | من ثيؤطوكية السبت | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "gOOb6LGNdKc",
+"title": "تمجيد السيده العذراء مريم | السلام لك يا مريم",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "0Xsq-tsJiVo",
+"title": "تمجيد رئيس الملائكة الجليل ميخائيل",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "WLZ-9kWHtaY",
+"title": "تمجيد رئيس الملائكة الجليل جبرائيل | الملاك غبريال",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "vY7gZw7iU-8",
+"title": "تمجيد أمير الشهداء مار جرجس الرومانى .. السلام لك يا جورجيوس .. بصوت ساتر ميخائيل",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "9T99nxSeGGs",
+"title": "تمجيد الشهيد العظيم مار مينا العجايبى",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "u_GJtiay6Ug",
+"title": "تمجيد الآنبا موسى الآسود",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "sQoh-G5yHT4",
+"title": "تمجيد الأنبا شنودة رئيس المتوحدين",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "9MC-_T6hTyE",
+"title": "تمجيد الأنبا كاراس السائح",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "2lLooC6R-Hk",
+"title": "تمجيد البابا كيرلس السادس",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "70oB5OR-gm4",
+"title": "مديح باكر للقديسين",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "WTDRZHjNfHk",
+"title": "تمجيد الأنبا ابرام أسقف الفيوم والجيزة",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "7VgVrMhswyo",
+"title": "تمجيد أبونا بيشوى كامل",
+"channel": "Amir Tadros",
+"tags": [
+"hymns|السيدة العذراء والقديسين"
+]
+},
+{
+"id": "yczty42gP9A",
+"title": "لحن بيك اثرونوس - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "AHZi7n47Hi8",
+"title": "لحن ميغالو - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "cTsZOCs9g2M",
+"title": "لحن اوندوس - كامل - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "qNRuMdF_k6o",
+"title": "لحن ابيكران للمعلم ابراهيم عياد 2021",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "y6-20dJnzmo",
+"title": "لحن اى اغابى المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "UCOgP2lOdYQ",
+"title": "لحن ال القربان - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "DcpRsjQ6yDw",
+"title": "لحن بى ابنفما - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "qOWoLgKlXIM",
+"title": "لحن اوكاتى شيسيس - المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "F4jF_YpbY7k",
+"title": "لحن بى ابنفما - خوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "0mqwpqu8nKo",
+"title": "لحن بى أويك لخوروس الكلية الاكليريكية بقيادة المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "50yCp168qtc",
+"title": "لحن بينيشتي الكبير المعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"hymns|ألحان الكنيسة التعليمية"
+]
+},
+{
+"id": "Zsa6uykcYBc",
+"title": "ألبوم اغلى ما في حياتي | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|ترانيم روحية"
+]
+},
+{
+"id": "k17aFSCPLoY",
+"title": "ترنيمة أنت أغلى ما فى حياتى - بيانو وعود | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|ترانيم روحية"
+]
+},
+{
+"id": "qLngorpfNi0",
+"title": "ترنيمة عمر ما كان الفدا حدوتة - برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|ترانيم روحية"
+]
+},
+{
+"id": "56UEQTePoyA",
+"title": "ترنيمة كيف أنسى | برسوم القمص اسحق",
+"channel": "Barsoum Elkomos Eshak - برسوم القمص اسحق",
+"tags": [
+"hymns|ترانيم روحية"
+]
+},
+{
+"id": "fM7tn0FfzcQ",
+"title": "القداس الالهي ( الباسيلي ) ابونا انطونيوس ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "xs3fa0shlfI",
+"title": "القداس الباسيلى ابونا اسحق عوض والمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "zcS2-XNs1IY",
+"title": "القداس الباسيلى ابونا ساويرس مرقس والمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "QbxT4iF_LZs",
+"title": "القداس الباسيلى ابونا يوحنا فؤاد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "9uaSLxHXdJw",
+"title": "القداس الباسيلي ابونا مينا سامي",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "drZ0JxulQgk",
+"title": "القداس الباسيلى التعليمى - عربى - ابونا ابرأم الابنوبى",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "EK4KZtyle9w",
+"title": "القداس الباسيلى التعليمى - عربى - ابونا ابرأم الابنوبى - تقديس الدم",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "zrJ5t6AetAc",
+"title": "القداس الباسيلى التعليمى - المعلم ابراهيم عياد - قدوس",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "VZY4wNh2_tc",
+"title": "القداس الباسيلى التعليمى - المعلم ابراهيم عياد - مستحق وعادل",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الباسيلي"
+]
+},
+{
+"id": "1xCELnsGuzI",
+"title": "القداس الغريغوري بصوت الانبا رافائيل",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الغريغوري"
+]
+},
+{
+"id": "B4YL4H-cwPw",
+"title": "القداس الغريغوري ابونا رويس فريد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الغريغوري"
+]
+},
+{
+"id": "nfqgcj-8V2s",
+"title": "القداس الغريغورى ابونا ساويرس مرقس والمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الغريغوري"
+]
+},
+{
+"id": "11xoGwAJRTQ",
+"title": "القداس الغريغورى | ابونا يسى رزق | المعلم ابراهيم عياد | عيد العنصرة",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الغريغوري"
+]
+},
+{
+"id": "qDXudLq7xvg",
+"title": "قداس غريغوري ابونا يوسف اسعد",
+"channel": "Christian Radio Channel",
+"tags": [
+"liturgies|القداس الغريغوري"
+]
+},
+{
+"id": "dgRmRup72-E",
+"title": "الحان القداس الغريغورى - المعلم جاد لويس",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الغريغوري"
+]
+},
+{
+"id": "moAKJQvSrOw",
+"title": "القداس الكيرلسى نيافة الانبا يؤانس والمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الكيرلسي"
+]
+},
+{
+"id": "684mBd_6zek",
+"title": "القداس الكيرلسى بصوت ابونا انطونيوس ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الكيرلسي"
+]
+},
+{
+"id": "wWbTqqihYPw",
+"title": "القداس الكيرلسى ابونا اسطفانوس رزق",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الكيرلسي"
+]
+},
+{
+"id": "JKAyLcJ_4q4",
+"title": "القداس الكيرلسى ابونا ساويرس مرقس والمعلم ابراهيم عياد",
+"channel": "Alleluia",
+"tags": [
+"liturgies|القداس الكيرلسي"
+]
+},
+{
+"id": "5_fhNd_bfHw",
+"title": "قداس عيد الميلاد المجيد ٢٠٢٥ من كاتدرائية ميلاد السيد المسيح بالعاصمة الادارية الجديدة",
+"channel": "Logos TV",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "FQI_CRekXGw",
+"title": "قداس عيد الميلاد المجيد 2026",
+"channel": "Alleluia",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "SEMi5xX7g70",
+"title": "قداس عيد القيامة المجيد 2026",
+"channel": "Alleluia",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "-sf_0sGy734",
+"title": "قداس عيد القيامة المجيد 2025",
+"channel": "Alleluia",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "taLcFSDjbnQ",
+"title": "القداس الالهى الثاني يوم الاثنين من  صوم الميلاد المجيد 11 - 12 - 2023",
+"channel": "St George Ava Abraam Heliopolis",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "D4xG4WrF7Ws",
+"title": "القداس الالهى الاول يوم الاحد ( أحد الساميرية ) من الصوم الكبير  23 / 3 / 2025",
+"channel": "St George Ava Abraam Heliopolis",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "7BNcLRv4MVM",
+"title": "القداس الإلهي - الصوم الكبير - 25 فبراير 2025",
+"channel": "St. Mark & Ava Bishoy Coptic Orthodox Church",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "3y4qb65_C_s",
+"title": "The Lakan Prayers & The Holy Theophany Feast Liturgy  1/20/2020",
+"channel": "Saint George and Saint Shenouda Coptic Orthodox Church of Jersey City NJ",
+"tags": [
+"liturgies|قداسات الأعياد والمواسم"
+]
+},
+{
+"id": "aVFgnHHOWHc",
+"title": "The Coptic Orthodox Divine Liturgy in English Complete",
+"channel": "mauricecyril",
+"tags": [
+"liturgies|القداس بلغات أخرى"
+]
+},
+{
+"id": "YW24AqrNX88",
+"title": "Liturgy of St Basil (Coptic/Arabic) (feat. Fr. Philopateer Kamal)",
+"channel": "Coptic Oud - Topic",
+"tags": [
+"liturgies|القداس بلغات أخرى"
+]
+},
+{
+"id": "gBixTJ-KN_Q",
+"title": "St. Basil's Liturgy - The Commemoration of the Saints (Coptic) مجمع القداس الباسيلي قبطي",
+"channel": "ilovetasbeha",
+"tags": [
+"liturgies|القداس بلغات أخرى"
+]
+},
+{
+"id": "Y2QwKz3ol5s",
+"title": "فيلم الأنبا بولا أول السواح",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "c04NaPqXQ7o",
+"title": "فيلم الأنبا موسي الاسود",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "BsCiw3aTmKY",
+"title": "فيلم القديس يوحنا القصير",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "mnvjg4QqrkU",
+"title": "فيلم القديس الأنبا شنودة رئيس المتوحدين",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "BY_FIZhQTlU",
+"title": "فيلم الأنبا بيشوى حبيب مخلصنا الصالح",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "iocCrQqwVGE",
+"title": "فيلم الأنبا برسوم العريان",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "kWjA15xiQaU",
+"title": "فيلم الأنبا صرابامون أبو طرحة",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "JAX_qyGrJhs",
+"title": "فيلم القديس أبو نفر السائح | الأنبا نوفير",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "klN__z5Kidw",
+"title": "فيلم القديس الأنبا توماس السائح",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "XypZTVl9JYM",
+"title": "فيلم القديس هيرمينا السائح",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "9dUKhVzrC7M",
+"title": "فيلم القديس بشنونه",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "6V_JEkOFh8M",
+"title": "49 MARTYRS Official Movie (HD) | فيلم ٤٩ شهيداً - شيوخ برية شيهيت",
+"channel": "Director Joseph Nabil",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "0gVVS3AcTLM",
+"title": "فيلم شهداء شيوخ بريه شيهيت ال 49",
+"channel": "Jesus Tv",
+"tags": [
+"saints|آباء رهبان وسواح"
+]
+},
+{
+"id": "e4f0hCP_h4Q",
+"title": "فيلم مار جرجس الرومانى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "HdUTVZXZeIg",
+"title": "فيلم  القديس العظيم مارمينا العجائبي",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "2gwVzxda3Fw",
+"title": "فيلم أبو سيفين  - الشهيد العظيم فيلوباتير مرقوريوس",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "a37cNSuBGCk",
+"title": "فيلم الامير تادرس الشطبي",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "KXmXEOGdfjs",
+"title": "فيلم القديس ابانوب",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "Na62SkqIrAo",
+"title": "فيلم القديس يوليوس الاقفهصى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "KuF90VWlgBo",
+"title": "فيلم مكسيموس ودوماديوس",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "uBjE6J1WOms",
+"title": "فيلم الشهيد كيرياكوس وأمه القديسه يو ليطة",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "8pbCx-7n_V8",
+"title": "فيلم القديس أبسخيرون القلينى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|شهداء وأمراء"
+]
+},
+{
+"id": "DT-5omfWLvc",
+"title": "فيلم القديسه العذراء مريم",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "2YiBZf-GexI",
+"title": "فيلم القديسه مريم المصرية ( التائبة )",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "yJ2SPTqE1qY",
+"title": "فيلم تماف إيرينى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "gYbsEC2FpVU",
+"title": "فيلم القديسه رفقه واولادها الخمسة",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "iweHs7V40XA",
+"title": "فيلم القديسه بربارة",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "jMALk8yNT2s",
+"title": "فيلم القديسه مارينا",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "Gu3tV9-M9QA",
+"title": "فيلم القديسة أناسيمون ملكة الوحوش | القديسة الهبيلة",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "xYGRV8DSvPM",
+"title": "فيلم القديسة بائيسة التائبه",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "aXYAGaWqWuQ",
+"title": "فيلم  الشهيدة مهرائيل | الشهيدة مهراتي",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "WBoxeDZuQwc",
+"title": "فيلم القديسه أربسيما",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "IqvQhbHKM6w",
+"title": "فيلم أم الغلابة",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسات"
+]
+},
+{
+"id": "3k-hcoe9mjU",
+"title": "فيلم البابا كيرلس السادس",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "NpAJLh_mno8",
+"title": "فيلم البابا كيرلس جوه الطاحونه",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "zhUORQtukpA",
+"title": "فيلم البابا بطرس الأول خاتم الشهداء",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "W5mlWd4fB_k",
+"title": "فيلم تاج السريان الأنبا ساويرس الأنطاكى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "Up4fT6L87MY",
+"title": "فيلم الأنبا مكاريوس أسقف قنا",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "LZ6z7rppb6w",
+"title": "فيلم الانبا رويس",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "MQ8bnFyKVwM",
+"title": "فيلم الانبا صموئيل المعترف",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "lBfRYUYt1_o",
+"title": "فيلم الانبا يوأنس اسقف الغربية",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "UckyirzOACY",
+"title": "فيلم الانبا متاؤس الفاخورى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "DbIGIHlk3vk",
+"title": "فيلم الانبا ابرام",
+"channel": "Jesus Tv",
+"tags": [
+"saints|باباوات وأساقفة"
+]
+},
+{
+"id": "VBI2uUJN_j4",
+"title": "فيلم ابونا بيشوي كامل",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "dDYZB8HOGTE",
+"title": "فيلم ابونا يسي ميخائيل",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "J3f0pn3A4og",
+"title": "فيلم ابونا عبد المسيح المناهرى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "P7faffzC0Oo",
+"title": "فيلم ابونا ابراهيم البسيط H D",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "zGHO-AnrTFs",
+"title": "فيلم ابونا أندراوس الصموئيلي",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "DciO27SHZc8",
+"title": "فيلم أبونا ميخائيل البحيري المحرقي",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "BaDM1wnqFlI",
+"title": "Nesr El-Barya Movie (HD) | فيلم نسر البرية - قصة حياة الراهب فلتاؤس السرياني",
+"channel": "Director Joseph Nabil",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "02syMD4_jfo",
+"title": "فيلم أبونا عبد المسيح الحبشي",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "H8E3ETP9ooo",
+"title": "فيلم ابونا يسطس الانطونى",
+"channel": "Jesus Tv",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "EYd-tCYYWyE",
+"title": "Abo Nofer Official Movie (2K) | فيلم أبو نوفر السائح",
+"channel": "Director Joseph Nabil",
+"tags": [
+"saints|قديسون معاصرون"
+]
+},
+{
+"id": "IQHlLqRBZx0",
+"title": "فيلم القديس مار مرقس الرسول",
+"channel": "Jesus Tv",
+"tags": [
+"saints|رسل وآباء الكنيسة"
+]
+},
+{
+"id": "fyY2FFAOUn4",
+"title": "فيلم بطرس الرسول صخرة الأيمان",
+"channel": "Jesus Tv",
+"tags": [
+"saints|رسل وآباء الكنيسة"
+]
+},
+{
+"id": "XLPx4zEVlxM",
+"title": "فيلم حياة القديس يوحنا الحبيب",
+"channel": "Jesus Tv",
+"tags": [
+"saints|رسل وآباء الكنيسة"
+]
+},
+{
+"id": "VruGqTAp7_M",
+"title": "فيلم القديس يوحنا ذهبي الفم",
+"channel": "Jesus Tv",
+"tags": [
+"saints|رسل وآباء الكنيسة"
+]
+},
+{
+"id": "jQrIHhHgICs",
+"title": "فيلم أيوب البار",
+"channel": "Jesus Tv",
+"tags": [
+"saints|رسل وآباء الكنيسة"
+]
+},
+{
+"id": "13nTi4l6hcU",
+"title": "فيلم طوبيا",
+"channel": "Jesus Tv",
+"tags": [
+"saints|رسل وآباء الكنيسة"
+]
+},
+{
+"id": "vK3tTaL_9mw",
+"title": "قصة صوتية عن حياة الأنبا أنطونيوس أب الرهبان",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "bDSRDJEtJFQ",
+"title": "قصة صوتية عن حياة الأنبا بولا أول السواح",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "eVOraO2CU40",
+"title": "قصة صوتية عن حياة الأنبا شنودة رئيس المتوحدين",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "s4V4u4SE9NU",
+"title": "قصة صوتية عن حياة الأنبا بيشوى الرجل الكامل حبيب مخلصنا الصالح",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "DDLb5vClLYA",
+"title": "قصة صوتية عن حياة القديس أبو مقار | الأنبا مقاريوس الكبير",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "EW7zYriK-W8",
+"title": "قصة صوتية عن حياة الشهيد مار مينا العجايبى",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "Dwl9AMGlKSQ",
+"title": "قصة صوتية عن حياة الشهيد مار جرجس الرومانى",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "L785HA-6M6o",
+"title": "قصة صوتية عن حياة الشهيد فيلوباتير مرقوريوس | أبى سيفين",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "9FtmP6TtnVI",
+"title": "قصة صوتية عن حياة الشهيدة دميانة والأربعون عذراء",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "yVb484dUVWc",
+"title": "قصة صوتية عن حياة البابا كيرلس السادس البطريرك الـ116 | إنتاج أسقفية حلوان والمعصرة",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "UcQIqZ0ET9I",
+"title": "قصة صوتية عن حياة البابا شنودة الثالث البطريرك الـ117",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "ZNOlJfE6_1I",
+"title": "قصة صوتية عن حياة الأنبا ابرام أسقف الفيوم والجيزة",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "ufuOhC4VFoo",
+"title": "قصة صوتية عن حياة القديس مار مرقس الرسول | كاروز الديار المصرية",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "3d4XDYBNyng",
+"title": "قصة صوتية عن حياة مار بولس الرسول",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "gEE23mY1VxE",
+"title": "قصة صوتية عن رحلة العائلة المقدسة لأرض مصر",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "GGR0cAyTPq4",
+"title": "قصة صوتية عن حياة السيدة العذراء مريم والدة الإله",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "j7bH5pOPbw0",
+"title": "قصة صوتية عن ميلاد السيد المسيح",
+"channel": "Amir Tadros",
+"tags": [
+"saints|قصص صوتية عن القديسين"
+]
+},
+{
+"id": "dT3brwyqbkw",
+"title": "مصداقية الوحي فى العهد القديم   نهضة صوم الميلاد  ك العذراء جاردن سيتى انبا رافائيل  7 12 2019 المحا",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "lphGXYQiDZE",
+"title": "اليوم السادس من نهضة صوم الميلاد المجيد الخميس الموافق 2023-12-7@san_mark_church_qena",
+"channel": "كنيسة الكاروز مارمرقس الرسول بقنا",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد"
+]
+},
+{
+"id": "0Eg_UncIPjI",
+"title": "الرسالة البابوية لعيد الميلاد المجيد 2026",
+"channel": "Coptic Orthodox Church",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد"
+]
+},
+{
+"id": "rCGGSvLZ93c",
+"title": "عظة \" شخصيات حول الميلاد \" لنيافة الانبا مكاريوس الاسقف العام",
+"channel": "Anba Macarius",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|الأنبا مكاريوس"
+]
+},
+{
+"id": "OYqIgYsjUxY",
+"title": "عظة \"اطفال بيبت لحم \" لنيافة الانبا مكاريوس الاسقف العام",
+"channel": "Anba Macarius",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|الأنبا مكاريوس"
+]
+},
+{
+"id": "-4mvuYeGMbo",
+"title": "عظة \"عجائب فى التجسد \" لنيافة الانبا مكاريوس الاسقف العام",
+"channel": "Anba Macarius",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|الأنبا مكاريوس"
+]
+},
+{
+"id": "rvK1_WrVnS0",
+"title": "عظة \"التجسد ودام بتولية العدراء \"  لنيافة الانبا مكاريوس الاسقف العام",
+"channel": "Anba Macarius",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|الأنبا مكاريوس"
+]
+},
+{
+"id": "bZA887yFDZI",
+"title": "ميلاد جديد - «ها العذراء تحبل وتلد ابنا وتدعو اسمه عمانوئيل» - نيافة الأنبا مقار - الحلقة 18",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد"
+]
+},
+{
+"id": "JIAYyLmg4Hw",
+"title": "#ابونا #بيشوى #عياد #عظة #لعيد #الميلاد #المجيد",
+"channel": "محبي القس بيشوي عياد القس بيشوي عياد",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد"
+]
+},
+{
+"id": "U-vVj1pq71E",
+"title": "عظة الاحد.... 19/12/2021....الاحد الثاني من كيهك... القمص/أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|القمص أنجيلوس جرجس"
+]
+},
+{
+"id": "SBDgbrKLF6Y",
+"title": "رحله العائلة المقدسة...عظة ..الأحد 12/1/2020.... للقمص /أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|القمص أنجيلوس جرجس"
+]
+},
+{
+"id": "4AMtn9k5xdQ",
+"title": "عظة \" ختام الثيؤطوكيات\" لنيافة الانبا مكاريوس",
+"channel": "Anba Macarius",
+"tags": [
+"sermons|عظات صوم الميلاد والتجسد",
+"sermons|الأنبا مكاريوس"
+]
+},
+{
+"id": "1cQZX00FAqU",
+"title": "18ـ لكل شئ تحت السموات وقت 31 05 1989 محاضرات يوم الأربعاء البابا شنودة الثالث",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "1qUhhgiSRW0",
+"title": "لا تدخل الملكوت وحدك - لقداسة البابا شنوده الثالث - 11 ديسمبر 2002",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "-CQLdLiANhw",
+"title": "\"الآباء الرسل\" - لقداسة البابا شنوده الثالث - 22 يونيه 2005",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "2GnBVsW0KRM",
+"title": "الافتقاد - عظة قداس عيد جلوس قداسة البابا شنودة الثالث 13 نوفمبر 1988 وسيامة اباء اساقفة",
+"channel": "Alleluia",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "HcxJ4EAed08",
+"title": "39ـ العوائق وليست موانع 09 12 1992 محاضرات يوم الأربعاء البابا شنودة الثالث",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "IPP_Zv3BS3s",
+"title": "31ـ الخوف والسلام القلبى 14 10 1992 محاضرات يوم الأربعاء البابا شنودة الثالث",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "q3exkYAimrI",
+"title": "8ـ الأتضاع 01 05 1991 محاضرات يوم الأربعاء البابا شنودة الثالث",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "cbgN503PO-k",
+"title": "6ـ القسوة 12 02 1992 محاضرات يوم الأربعاء البابا شنودة الثالث",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "w8yRnFhU4X4",
+"title": "22ـ أحياناً تكون السرعة حكمة 20 06 1990  محاضرات يوم الأربعاء البابا شنودة الثالث",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "KxFm1vuRBqU",
+"title": "استقبال العام الجديد † عظه للبابا شنودة الثالث † 1975",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "UtjgUOmuvM0",
+"title": "مثل الغنى ولعازر † وعظه للبابا شنودة الثالث † من أمثال السيد المسيح † 1999",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "c6LPTwsEwbI",
+"title": "قيامة السيد المسيح من بين الأموات † عظه هامه جدا للبابا شنوده الثالث † 1996",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "zB1Wpo5eLI4",
+"title": "الصلاة والحديث مع الله † عظه للبابا شنوده الثالث † 1989",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "gB7gaGxVKA4",
+"title": "حلاوة الخطيه وقساوة القلب † وعظه رائعه للبابا شنوده الثالث † 1977",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "tNx6_xKomWQ",
+"title": "هل قال السيد المسيح انا الله اعبدونى ؟ † سؤال هام جداً للبابا شنوده الثالث † 1989",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "JDY5AJuYGy4",
+"title": "الخطايا الأمهات عظه للبابا شنوده الثالث 29/05/1991",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "kNPOadn4QoM",
+"title": "آداب الحديث والمناقشة † عظه للبابا شنوده الثالث † 1988",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "nJJJxxACzME",
+"title": "عظة - لا تخافوا - قداسة البابا شنودة الثالث",
+"channel": "Coptic Faith",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "gbs6lIcloLk",
+"title": "عظة - الفتور الروحي و اسبابه - البابا شنودة الثالث",
+"channel": "Coptic Faith",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "-GM5vqvoo-s",
+"title": "إتخانق مع ربنا - وعود الله قداسة البابا شنودة الثالث",
+"channel": "Hanan Gobran",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "u0wAmC4u_kA",
+"title": "أحد الابن الضال من الصوم الكبير | البابا شنودة الثالث | العظة الكاملة",
+"channel": "Gems of the Word | جواهر الكلمة",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "iimOQfhp8I4",
+"title": "كيف نستفيد من الصوم الكبير | البابا شنودة الثالث  | 9 مارس 2005 | جودة عالية",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|البابا شنودة الثالث"
+]
+},
+{
+"id": "jfNAFR-OI0g",
+"title": "العظة الاسبوعية لقداسة البابا الأنبا تواضروس الثانى من كنيسة السيدة العذراء  والقديس يوسف بسموحة",
+"channel": "Logos TV",
+"tags": [
+"sermons|البابا تواضروس الثاني"
+]
+},
+{
+"id": "5m8_rF7tne4",
+"title": "التطويبات | عظة البابا تواضروس في قداس تدشين كاتدرائية البشارة والملاك غبريال بمحور ترعة المحمودية",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا تواضروس الثاني"
+]
+},
+{
+"id": "RdK17IXCZ_Q",
+"title": "رسالة كورنثوس الثانية - الإصحاح 12 - مع البابا تواضروس الثاني - «فرح عظيم» - يوميات قراءة وتأمل",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا تواضروس الثاني"
+]
+},
+{
+"id": "c_8RTJioUng",
+"title": "رسالة كورنثوس الثانية - الإصحاح السادس - مع البابا تواضروس الثاني - «فرح عظيم» - يوميات قراءة وتأمل",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا تواضروس الثاني"
+]
+},
+{
+"id": "TajFjJ8ulzM",
+"title": "«فرح عظيم»- الإصحاح 8 من رسالة بولس الرسول إلى أهل رومية.. يوميات قراءة وتأمل- البابا تواضروس الثاني",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا تواضروس الثاني"
+]
+},
+{
+"id": "rI4h7rB3ikw",
+"title": "«فرح عظيم»- الإصحاح 12من رسالة بولس الرسول إلى أهل رومية.. يوميات قراءة وتأمل- البابا تواضروس الثاني",
+"channel": "Mesat - مي سات",
+"tags": [
+"sermons|البابا تواضروس الثاني"
+]
+},
+{
+"id": "1AbD6Ww97aw",
+"title": "14- هل يفقد الله أحد أولاده - سلسلة مؤتمرات \"هلم نتحاجج\" 2026 - أبونا داود لمعى",
+"channel": "Fr Daoud Lamei",
+"tags": [
+"sermons|القمص داود لمعي"
+]
+},
+{
+"id": "eGC2S1lNCqw",
+"title": "عظة - لا أصعد فى وسطك .. خدمة الله بدون الله - أبونا داود لمعي",
+"channel": "Fr Daoud Lamei",
+"tags": [
+"sermons|القمص داود لمعي"
+]
+},
+{
+"id": "tu2Ey-nYIZA",
+"title": "عشاء عرس الحمل - مؤتمر مين هيدخل السما - أبونا داود لمعي",
+"channel": "Fr Daoud Lamei",
+"tags": [
+"sermons|القمص داود لمعي"
+]
+},
+{
+"id": "XErUJikyZAY",
+"title": "ليه ؟ †  وعظه قويه لأبونا داود لمعي † Why † abouna Dawood Lamey",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|القمص داود لمعي"
+]
+},
+{
+"id": "epucB4FDh0E",
+"title": "ليه الله سايب الشر فى العالم ؟ † عظة ابونا داود لمعي † سلسله عظات عن الشك والالحاد",
+"channel": "Coptic Mix",
+"tags": [
+"sermons|القمص داود لمعي"
+]
+},
+{
+"id": "VJzgdnqxQTY",
+"title": "شهوة الفرح - مؤتمر الشهوات الروحية - أبونا داود لمعي",
+"channel": "Fr Daoud Lamei",
+"tags": [
+"sermons|القمص داود لمعي"
+]
+},
+{
+"id": "MtHPb1FW40I",
+"title": "ان كان احد لايولد ثانية من فوق لايقدر ان يرا ملكوت الله عظة قداس السبت 24 10 2020 انبا رافائيل",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "31eujado2C4",
+"title": "الحياة الابدية  عظة قداس عيد الصليب 27 9 2020 انبا رافائيل",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "KwqIFCiqfbw",
+"title": "الانسان كائن سمائي 25   9 2020انبا رافائيل -عظة قداس عيد الشهيد استفانوس",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "Yg1YJBtOrnQ",
+"title": "ليس تلميذ افضل من معلمة -انبا رافائيل- عظة عشية عيد استفانوس 24 9 2020",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "TJwErIx-R0c",
+"title": "عظة قداس الاثنين من الاسبوع السابع من الخماسين المقدسة وعيد دخول المسيح ارض مصر  انبا رافائيل 1 6 20",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "jO_qE-AroSM",
+"title": "مثل العبد الذي لا يغفر #أنبا_رافائيل  عظة بصخة الساعة الحادية عشرة من ليلة الأربعاء  30-4-2024",
+"channel": "Bishop Ava Raphail",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "87Gy3X4bh08",
+"title": "فكر وتعاليم ربنا يسوع المسيح بخصوص الصيام في كل الكتاب المقدس - الأنبا رافائيل الأسقف العام",
+"channel": "قناة الكنوز القبطية الأولى",
+"tags": [
+"sermons|الأنبا رافائيل"
+]
+},
+{
+"id": "7-K_qsHtNTg",
+"title": "عظة \" كيف نعيد عيدا روحانيا \" لنيافة الانبا مكاريوس الاسقف العام",
+"channel": "Anba Macarius",
+"tags": [
+"sermons|الأنبا مكاريوس"
+]
+},
+{
+"id": "7J25G0BON3E",
+"title": "عظة الأحد....12/12/2021.... بالتسبيح نعلن ايماننا.... القمص/أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|القمص أنجيلوس جرجس"
+]
+},
+{
+"id": "6E5SCKUAeyw",
+"title": "البداية الجديدة...عظة ..الأحد 29/12/2019 .... للقمص /أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|القمص أنجيلوس جرجس"
+]
+},
+{
+"id": "YughpgInUoc",
+"title": "عظة 6/12/2020...الترك لاجل المسيح....... القمص/أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|القمص أنجيلوس جرجس"
+]
+},
+{
+"id": "P2q_3mr6F-Y",
+"title": "عظة.... 27/11/2020..نقل جبل المقطم....... القمص/أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|القمص أنجيلوس جرجس"
+]
+},
+{
+"id": "fm8ks8RxuCA",
+"title": "عظة الاحد....نحن صنعة يديه15/11/2020     القمص/أنجيلوس جرجس",
+"channel": "القمص انجيلوس جرجس Fr.angelos gerges",
+"tags": [
+"sermons|القمص أنجيلوس جرجس"
+]
+}
 ]

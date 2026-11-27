@@ -22,6 +22,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .cross{position:relative;width:54px;height:54px;margin:0 auto 12px;animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-6px)}}
 .hero h1{position:relative;margin:0 0 6px;font-size:clamp(26px,6vw,42px);font-weight:700}
+.hero .by{margin-top:10px;font-size:14px;color:var(--gold);font-weight:500}
 .hero p{position:relative;margin:0 auto;max-width:560px;color:#f1e3c8}
 .stats{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
 .stat{background:rgba(255,255,255,.12);border:1px solid rgba(217,180,90,.4);border-radius:999px;padding:4px 14px;font-size:14px;animation:rise .7s both}
@@ -97,14 +98,15 @@ footer{max-width:860px;margin:26px auto 0;padding:0 18px;color:var(--ink2);font-
 <header class="hero">
   <svg class="cross" viewBox="0 0 100 100" aria-hidden="true"><path d="M42 8h16v34h34v16H58v34H42V58H8V42h34z" fill="#d9b45a"/></svg>
   <h1>مكتبة الصوتيات القبطية الأرثوذكسية</h1>
-  <p>ترانيم كيهك وصوم الميلاد والقداسات والعظات في مكان واحد. اضغط تشغيل وكمّل سماع من غير ما تختار كل مرة.</p>
+  <p>ألحان وترانيم، عظات، قداسات، أفلام قديسين، والكتاب المقدس مسموع، كله في مكان واحد. اضغط تشغيل وكمّل سماع من غير ما تختار كل مرة.</p>
+  <p class="by">تم عمل المكتبة بواسطة مينا عادل</p>
   <div class="stats" id="stats"></div>
 </header>
 <main>
   <section class="panel">
     <input class="search" id="q" type="search" placeholder="ابحث بالعنوان أو اسم المتحدث أو القناة" aria-label="بحث">
     <div class="chips" id="secs" role="group" aria-label="الأقسام"></div>
-    <div class="chips sub" id="spk" role="group" aria-label="المتحدث" hidden></div>
+    <div class="chips sub" id="spk" role="group" aria-label="الأقسام الفرعية" hidden></div>
   </section>
   <div class="toolbar">
     <h2 id="h2"></h2><span class="count" id="count"></span>
@@ -139,31 +141,30 @@ footer{max-width:860px;margin:26px auto 0;padding:0 18px;color:var(--ink2);font-
 (function(){
 'use strict';
 var LIB=JSON.parse(document.getElementById('data').textContent);
-var SECS=[['all','الكل'],['fav','المفضلة'],['nativity','صوم الميلاد'],['kiahk','ترانيم كيهك'],['liturgies','القداسات'],['sermons','العظات']];
-var TAG={nativity:'صوم الميلاد',kiahk:'ترانيم كيهك',liturgies:'قداس',sermons:'عظة'};
+LIB.forEach(function(i){i.tg=i.tags.map(function(t){var p=t.split('|');return {c:p[0],s:p[1]}})});
+var SECS=[['all','الكل'],['fav','المفضلة'],['hymns','الألحان والترانيم'],['sermons','العظات'],['liturgies','القداسات'],['saints','أفلام القديسين'],['bible','الكتاب المقدس']];
 var $=function(i){return document.getElementById(i)};
 function store(k,v){try{if(v===undefined){return JSON.parse(localStorage.getItem(k))}localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
 var favs=store('fav.v1')||[], section='all', speaker='الكل', query='', queue=[], qi=-1, shuffle=false, repeat=0, player=null, ready=false, playing=false, curId=null, pendingId=null, tick=null, sleepAt=0, speedI=0, SPEEDS=[1,1.25,1.5,0.75];
 var norm=function(s){return String(s).toLowerCase().replace(/[\u064b-\u065f\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')};
-function count(s){return LIB.filter(function(i){return i.sections.indexOf(s)>-1}).length}
+function count(s){return LIB.filter(function(i){return i.tg.some(function(t){return t.c===s})}).length}
 function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove('show')},3200)}
 function fmt(s){s=Math.max(0,Math.floor(s||0));var m=Math.floor(s/60),h=Math.floor(m/60);m=m%60;var ss=('0'+(s%60)).slice(-2);return h?h+':'+('0'+m).slice(-2)+':'+ss:m+':'+ss}
 function filtered(){var n=norm(query.trim());return LIB.filter(function(i){
-  if(section==='fav'){if(favs.indexOf(i.id)<0)return false}else if(section!=='all'&&i.sections.indexOf(section)<0)return false;
-  if(section==='sermons'&&speaker!=='الكل'&&i.speaker!==speaker)return false;
-  return !n||norm(i.title+' '+i.channel+' '+i.speaker).indexOf(n)>-1})}
+  if(section==='fav'){if(favs.indexOf(i.id)<0)return false}else if(section!=='all'){if(!i.tg.some(function(t){return t.c===section&&(speaker==='الكل'||t.s===speaker)}))return false}
+  return !n||norm(i.title+' '+i.channel+' '+i.tg.map(function(t){return t.s}).join(' ')).indexOf(n)>-1})}
 function renderChips(){
   $('secs').innerHTML='';SECS.forEach(function(s){var b=document.createElement('button');b.className='chip';b.type='button';b.setAttribute('aria-pressed',section===s[0]);
     var c=s[0]==='all'?LIB.length:s[0]==='fav'?favs.length:count(s[0]);b.innerHTML=s[1]+'<small>'+c+'</small>';b.onclick=function(){section=s[0];speaker='الكل';renderChips();renderList()};$('secs').appendChild(b)});
-  var sp=$('spk');if(section==='sermons'){var names=['الكل'];LIB.forEach(function(i){if(i.sections.indexOf('sermons')>-1&&names.indexOf(i.speaker)<0)names.push(i.speaker)});
-    sp.hidden=false;sp.innerHTML='';names.forEach(function(n){var b=document.createElement('button');b.className='chip';b.type='button';b.textContent=n;b.setAttribute('aria-pressed',speaker===n);b.onclick=function(){speaker=n;renderChips();renderList()};sp.appendChild(b)})}else{sp.hidden=true}}
+  var sp=$('spk');if(section!=='all'&&section!=='fav'){var names=['الكل'];LIB.forEach(function(i){i.tg.forEach(function(t){if(t.c===section&&names.indexOf(t.s)<0)names.push(t.s)})});
+    sp.hidden=false;sp.innerHTML='';names.forEach(function(n){var b=document.createElement('button');b.className='chip';b.type='button';var cn=n==='الكل'?count(section):LIB.filter(function(i){return i.tg.some(function(t){return t.c===section&&t.s===n})}).length;b.innerHTML=n+'<small>'+cn+'</small>';b.setAttribute('aria-pressed',speaker===n);b.onclick=function(){speaker=n;renderChips();renderList()};sp.appendChild(b)})}else{sp.hidden=true}}
 function renderList(){
   var items=filtered(),ul=$('list');ul.innerHTML='';
   $('h2').textContent=SECS.filter(function(s){return s[0]===section})[0][1];
   $('count').textContent=items.length+' من '+LIB.length;$('playAll').style.display=items.length?'':'none';
   if(!items.length){ul.innerHTML='<div class="empty">'+(section==='fav'?'لسه ما ضفتش حاجة للمفضلة. اضغط النجمة جنب أي عنصر.':'مفيش نتائج. جرّب كلمة تانية.')+'</div>';return}
   items.forEach(function(it,k){var li=document.createElement('li');li.className='card'+(it.id===curId?' playing':'');li.dataset.id=it.id;li.style.animationDelay=Math.min(k,12)*35+'ms';
-    var tags=it.sections.map(function(s){return TAG[s]}).join('، ');
+    var tags=it.tg.filter(function(t){return section==='all'||section==='fav'||t.c===section}).map(function(t){return t.s}).join('، ');
     li.innerHTML='<button class="play" type="button" aria-label="تشغيل"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><div class="info"><div class="t"></div><div class="m"></div></div><button class="fav" type="button" aria-label="مفضلة">'+(favs.indexOf(it.id)>-1?'★':'☆')+'</button>';
     li.querySelector('.t').textContent=it.title;
     var m=li.querySelector('.m');m.textContent=it.channel+(tags?' · '+tags:'');var eq=document.createElement('span');eq.className='eq on';eq.innerHTML='<i></i><i></i><i></i>';m.appendChild(eq);
@@ -211,8 +212,8 @@ function mediaSession(it){if(!('mediaSession' in navigator)||!it)return;try{navi
   navigator.mediaSession.setActionHandler('play',function(){player.playVideo()});navigator.mediaSession.setActionHandler('pause',function(){player.pauseVideo()});
   navigator.mediaSession.setActionHandler('nexttrack',function(){step(1,false)});navigator.mediaSession.setActionHandler('previoustrack',function(){step(-1,false)})}catch(e){}}
 $('q').oninput=function(){query=this.value;renderList()};
-$('stats').innerHTML=[['nativity','صوم الميلاد'],['kiahk','كيهك'],['liturgies','قداسات'],['sermons','عظات']].map(function(s,i){return '<span class="stat" style="animation-delay:'+i*90+'ms"><b>'+count(s[0])+'</b> '+s[1]+'</span>'}).join('');
-$('foot').textContent='كل المقاطع بتتشغّل من مشغّل يوتيوب الرسمي داخل الصفحة، ولا يتم تحميل أو حفظ أي ملف صوتي. المشغّل بيفضل ظاهر بحجم صغير لأن يوتيوب بيشترط كده. المفضلة محفوظة على جهازك فقط.';
+$('stats').innerHTML=[['hymns','ألحان وترانيم'],['sermons','عظات'],['liturgies','قداسات'],['saints','أفلام قديسين'],['bible','الكتاب المقدس']].map(function(s,i){return '<span class="stat" style="animation-delay:'+i*90+'ms"><b>'+count(s[0])+'</b> '+s[1]+'</span>'}).join('');
+$('foot').innerHTML='<div>تم عمل المكتبة بواسطة مينا عادل</div>';var fd=document.createElement('div');fd.textContent='كل المقاطع بتتشغّل من مشغّل يوتيوب الرسمي داخل الصفحة، ولا يتم تحميل أو حفظ أي ملف صوتي. المشغّل بيفضل ظاهر بحجم صغير لأن يوتيوب بيشترط كده. المفضلة محفوظة على جهازك فقط. أفلام القديسين فيديو كامل بيتسمع زي الصوت، والكتاب المقدس مسموع ومقروء على الشاشة.';$('foot').appendChild(fd);
 renderChips();renderList();
 })();
 </script>
