@@ -62,6 +62,43 @@ function Hero() {
   )
 }
 
+
+function Intro({ onDone }) {
+  const reduce = useReducedMotion()
+  useEffect(() => { const t = setTimeout(onDone, 9000); return () => clearTimeout(t) }, [onDone])
+  const words = ['ألحان وترانيم', 'عظات', 'قداسات', 'أفلام قديسين', 'الكتاب المقدس']
+  const rays = Array.from({ length: 12 }, (_, i) => i * 30)
+  return (
+    <motion.div className="intro" initial={{ opacity: 1 }} exit={{ opacity: 0, scale: 1.06 }} transition={{ duration: 0.6 }}>
+      <div className="glow g1" /><div className="glow g2" />
+      <div className="intro-in">
+        <div className="intro-cross">
+          {!reduce && rays.map((a) => (
+            <motion.span key={a} className="ray" style={{ rotate: a }} initial={{ scaleY: 0, opacity: 0 }} animate={{ scaleY: 1, opacity: [0, 0.7, 0.25] }} transition={{ delay: 0.9 + a / 600, duration: 1.2 }} />
+          ))}
+          <svg viewBox="0 0 100 100" width="110" height="110" aria-hidden="true">
+            <motion.path d="M42 8h16v34h34v16H58v34H42V58H8V42h34z" fill="none" stroke="#d9b45a" strokeWidth="2.5" strokeLinejoin="round"
+              initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1.6, ease: 'easeInOut' }} />
+            <motion.path d="M42 8h16v34h34v16H58v34H42V58H8V42h34z" fill="#d9b45a"
+              initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.3, duration: 0.8 }} />
+          </svg>
+        </div>
+        <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.5, duration: 0.8 }}>مكتبة الصوتيات القبطية الأرثوذكسية</motion.h1>
+        <div className="intro-words">
+          {words.map((w, i) => (
+            <motion.span key={w} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.1 + i * 0.25 }}>{w}</motion.span>
+          ))}
+        </div>
+        <motion.button className="intro-btn" type="button" onClick={onDone} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 3.4 }} whileTap={{ scale: 0.95 }} whileHover={{ scale: 1.04 }}>
+          ادخل المكتبة
+        </motion.button>
+        <motion.p className="intro-by" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 3.8 }}>تم عمل المكتبة بواسطة مينا عادل</motion.p>
+      </div>
+      <button className="intro-skip" type="button" onClick={onDone}>تخطي</button>
+    </motion.div>
+  )
+}
+
 function Eq({ on }) {
   return <span className="eq" aria-hidden="true">{[0, 1, 2].map((i) => (
     <motion.i key={i} animate={on ? { height: [4, 16, 6, 14, 4] } : { height: 4 }} transition={on ? { duration: 0.9, repeat: Infinity, delay: i * 0.18 } : { duration: 0.2 }} />
@@ -125,6 +162,8 @@ export default function App() {
   const [dur, setDur] = useState(0)
   const [toastMsg, setToastMsg] = useState('')
   const [started, setStarted] = useState(false)
+  const [intro, setIntro] = useState(() => { try { return !sessionStorage.getItem('intro.seen') } catch (e) { return true } })
+  const closeIntro = React.useCallback(() => { try { sessionStorage.setItem('intro.seen', '1') } catch (e) { /* ignore */ } setIntro(false) }, [])
 
   const R = useRef({ queue: [], qi: -1, player: null, ready: false, pending: null, seeking: false, fails: 0, sleepAt: 0 })
   const api = useRef({})
@@ -264,6 +303,7 @@ export default function App() {
 
   return (
     <>
+      <AnimatePresence>{intro && <Intro key="intro" onDone={closeIntro} />}</AnimatePresence>
       <Hero />
       <main>
         <section className="panel">
